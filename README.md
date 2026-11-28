@@ -124,10 +124,7 @@ one solution, or at least two solutions.
 ### Verify a submission
 
 ```bash
-python -m pysudoku verify \
-  --puzzle data/puzzle.txt \
-  --submission data/player_submission.txt
-```
+python -m pysudoku verify --puzzle data/puzzle.txt --submission data/player_submission.txt```
 
 The verifier prints a status and any changed clues, empty cells, or duplicate
 values. `data/player_submission.txt` is an example submission containing
