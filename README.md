@@ -1,5 +1,5 @@
 # PySudoku
-
+![Sudoku Game](Omnia_Mohamed.png)
 PySudoku is a Python Sudoku engine for parsing puzzles, finding and counting
 solutions, checking submissions, and playing Sudoku in the terminal. It uses
 the Python standard library and includes an interactive game developed as a
@@ -232,7 +232,7 @@ edge cases, and CLI integration.
 
 ## Demo video
 
-[Watch the PySudoku Interactive Game Demo](ADD_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)
+[Watch the PySudoku Interactive Game Demo](https://drive.google.com/file/d/17LSygbiFkuE-41Wx-VTq8MiC1Je9IwHr/view?usp=sharing)
 
 Replace the placeholder with the video link when it is available. The
 demonstration is intended to showcase the interactive terminal game, its main
